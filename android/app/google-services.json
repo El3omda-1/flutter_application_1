@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "507447975450",
+    "firebase_url": "https://pengo-farm-default-rtdb.firebaseio.com",
+    "project_id": "pengo-farm",
+    "storage_bucket": "pengo-farm.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:507447975450:android:7b8a407ff0b924c209fba3",
+        "android_client_info": {
+          "package_name": "com.el3omda.pigeonfarm"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDYm1yaKFPJ3lTFSH6ooljkE4PKcDWbpo8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
